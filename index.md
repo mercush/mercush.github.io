@@ -41,7 +41,7 @@ layout: default
 <article class="paper">
   <h3>Improving Autoformalization via Cycle Consistency and Incremental Type-Checking Using Language-Model Probabilistic Programs</h3>
   <p class="authors"><span class="me">Mauricio Barba da Costa</span>*, Fabian Zaiser*, Katherine M. Collins, Romir Patel, Timothy J. O'Donnell, Alexander K. Lew, Joshua B. Tenenbaum, Vikash K. Mansinghka, Cameron E. Freer</p>
-  <p class="venue">Book chapter in <em>Mathematical and Computational Linguistics for Proofs, MCLP 2025</em>, Studies in Computational Intelligence, Springer (to appear) &mdash; <a href="https://neurips.cc/virtual/2025/loc/san-diego/131104">workshop version</a></p>
+  <p class="venue">Mathematical and Computational Linguistics for Proofs (MCLP 2025), Springer SCI, to appear &mdash; <a href="https://neurips.cc/virtual/2025/loc/san-diego/131104">workshop version</a></p>
 </article>
 
 <h2 class="section-heading">Workshop</h2>
