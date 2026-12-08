@@ -11,7 +11,7 @@ layout: default
   </div>
 </section>
 
-<h2 class="section-heading">Conference & Journal</h2>
+<h2 class="section-heading">Conference, Journal, & Book Chapter</h2>
 
 <article class="paper">
   <h3><a href="{{ '/iclr2027_conference.pdf' | relative_url }}">A Closer Look at Power Sampling</a></h3>
@@ -36,6 +36,12 @@ layout: default
   <h3><a href="https://arxiv.org/abs/2510.10930">Evaluating Language Models' Evaluations of Games</a></h3>
   <p class="authors">Katherine M. Collins, Cedegao E. Zhang, Graham Todd, Lance Ying, <span class="me">Mauricio Barba da Costa</span>, Ryan Liu, Prafull Sharma, Adrian Weller, Ionatan Kuperwajs, Lionel Wong, Joshua B. Tenenbaum, Thomas L. Griffiths</p>
   <p class="venue">ICLR, 2026 &mdash; <a href="https://arxiv.org/abs/2510.10930">paper</a></p>
+</article>
+
+<article class="paper">
+  <h3>Improving Autoformalization via Cycle Consistency and Incremental Type-Checking Using Language-Model Probabilistic Programs</h3>
+  <p class="authors"><span class="me">Mauricio Barba da Costa</span>*, Fabian Zaiser*, Katherine M. Collins, Romir Patel, Timothy J. O'Donnell, Alexander K. Lew, Joshua B. Tenenbaum, Vikash K. Mansinghka, Cameron E. Freer</p>
+  <p class="venue">Book chapter in <em>Mathematical and Computational Linguistics for Proofs, MCLP 2025</em>, Studies in Computational Intelligence, Springer (to appear) &mdash; <a href="https://neurips.cc/virtual/2025/loc/san-diego/131104">workshop version</a></p>
 </article>
 
 <h2 class="section-heading">Workshop</h2>
